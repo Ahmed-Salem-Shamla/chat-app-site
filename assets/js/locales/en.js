@@ -81,7 +81,7 @@ export default {
   'shot.app.otp': 'One-time code',
   'shot.app.chats': 'Chats and unread counts',
   'shot.app.conversation': 'Conversation',
-  'shot.app.notification': 'New message notification',
+  'shot.app.notification': 'New message in the chat list',
   'shot.app.search': 'Search chats',
   'shot.app.contact': 'Contact profile',
   'shot.app.profile': 'My profile',

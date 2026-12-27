@@ -17,7 +17,7 @@ export const SCREENSHOTS = {
   },
   dashboard: {
     width: 1600,
-    height: 900,
+    height: 651,
     smallWidth: 800,
     ids: ['analytics', 'users', 'user-details', 'admins', 'people', 'legal'],
     demoIds: [],

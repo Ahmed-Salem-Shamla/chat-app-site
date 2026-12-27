@@ -81,7 +81,7 @@ export default {
   'shot.app.otp': 'رمز الدخول',
   'shot.app.chats': 'المحادثات وغير المقروء',
   'shot.app.conversation': 'المحادثة',
-  'shot.app.notification': 'إشعار رسالة جديدة',
+  'shot.app.notification': 'رسالة جديدة في قائمة المحادثات',
   'shot.app.search': 'البحث في المحادثات',
   'shot.app.contact': 'ملف جهة الاتصال',
   'shot.app.profile': 'ملفي الشخصي',
