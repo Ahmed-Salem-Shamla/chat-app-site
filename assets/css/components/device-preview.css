@@ -1,0 +1,38 @@
+/* Devices: the one the message is on stands in front, the others step back */
+.devices {
+  position: relative;
+  padding-block: 1.5rem 2.5rem;
+  padding-inline: 14%;
+}
+.device {
+  overflow: hidden;
+  box-shadow: var(--shadow-device);
+  transition: filter var(--ease), transform var(--ease);
+}
+.device:not(.is-active) { filter: brightness(0.78); }
+
+.device--browser { border-radius: 0.875rem; }
+.device--browser.is-active { transform: scale(1.03); }
+
+.device--phone {
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline-start: 0;
+  width: 27%;
+  border: 0.375rem solid #0d0a2c;
+  border-radius: 1.5rem;
+  background: #0d0a2c;
+}
+.device--phone img { border-radius: 1.125rem; }
+.device--phone.is-active { transform: translateY(-0.75rem); }
+
+/* The second phone: the person who receives the message */
+.device--phone-second {
+  inset-inline-start: auto;
+  inset-inline-end: 0;
+}
+
+@media (max-width: 40rem) {
+  .device--phone { border-width: 0.25rem; border-radius: 1rem; }
+  .device--phone img { border-radius: 0.75rem; }
+}
