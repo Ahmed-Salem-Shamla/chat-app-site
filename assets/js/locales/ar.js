@@ -126,7 +126,7 @@ export default {
   'contact.title': 'تريد تطبيق دردشة مثل وصل؟',
   'contact.lead': 'وصل مبني وجاهز للإطلاق. تواصل معي لنتحدث عن تطبيق دردشة لمجتمعك أو عملك.',
   'contact.email': 'البريد',
-  'contact.phone': 'الهاتف',
+  'contact.whatsapp': 'واتساب',
 
   'footer.map': 'خريطة الموقع',
   'footer.by': 'من تطوير',

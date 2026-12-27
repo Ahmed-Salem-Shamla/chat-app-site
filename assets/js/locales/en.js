@@ -126,7 +126,7 @@ export default {
   'contact.title': 'Want a chat app like Wasl?',
   'contact.lead': 'Wasl is built and ready to launch. Get in touch to talk about a chat app for your community or business.',
   'contact.email': 'Email',
-  'contact.phone': 'Phone',
+  'contact.whatsapp': 'WhatsApp',
 
   'footer.map': 'Site map',
   'footer.by': 'Built by',
